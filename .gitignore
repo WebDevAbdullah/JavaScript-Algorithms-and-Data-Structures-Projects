@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+
+# Coverage report
+coverage/
+
+# package files
+package-lock.json
