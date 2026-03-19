@@ -16,6 +16,14 @@ I implemented every project in **TypeScript** and wrote automated tests using **
 - **Testing:** [Vitest](https://vitest.dev/)
 - **Package Manager:** npm
 
+## 📂 Projects
+
+1. **Palindrome Checker** – Checks if a string is a palindrome, ignoring punctuation and capitalization.
+2. **Roman Numeral Converter** – Converts numbers into Roman numerals.
+3. **Caesar’s Cipher (ROT13)** – Encodes and decodes messages using a 13-character shift.
+4. **Telephone Number Validator** – Validates US phone numbers using multiple formats.
+5. **Cash Register** – Simulates a cash register returning correct change with coins and bills.
+
 ## 🚀 Getting Started
 
 ### Prerequisites
