@@ -1,4 +1,4 @@
-# JavaScript Algorithms and Data Structures – Legacy Certification (TypeScript)
+# JavaScript Algorithms and Data Structures – Certification (TypeScript)
 
 This repository contains my TypeScript solutions for the  
 [freeCodeCamp Legacy JavaScript Algorithms and Data Structures Certification](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/).
